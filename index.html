@@ -2,99 +2,180 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Вне кадра — техническое обеспечение мероприятий, Москва</title>
 <style>
+:root{--bg:#f8f9fa;--panel:#ffffff;--line:#dadde3;--txt:#1a1a2e;--mut:#6b7280;--acc:#d97706}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#1a1a1a;font-family:-apple-system,'Segoe UI',Roboto,'PT Sans',sans-serif;line-height:1.55}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,'Segoe UI',Roboto,'PT Sans',sans-serif;line-height:1.55}
+a{color:var(--acc);text-decoration:none}
 .wrap{max-width:980px;margin:0 auto;padding:40px 24px 80px}
 .top{display:flex;align-items:center;gap:16px;margin-bottom:34px}
 .top img{width:64px;height:64px}
-.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#d97706;font-weight:700}
-h1{font-size:40px;line-height:1.15;margin:.2em 0 .1em;color:#111}
-h2{font-size:13px;margin:34px 0 10px;color:#d97706;text-transform:uppercase;letter-spacing:.06em}
-p{margin:.4em 0;color:#333}
-.btn{display:inline-block;background:#d97706;color:#fff;font-weight:700;padding:12px 22px;border-radius:10px;margin-top:10px;text-decoration:none}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
-th,td{border:1px solid #ddd;padding:8px 12px;text-align:left}
-th{background:#f3f4f6;color:#555}
-.foot{margin-top:44px;font-size:12px;color:#bbb;border-top:1px solid #e0e0e0;padding-top:16px}
-.hero{background:linear-gradient(180deg,rgba(217,119,6,.08),transparent 70%);border-bottom:1px solid #e0e0e0;padding:40px 0 20px}
-.price{font-size:26px;font-weight:700;color:#d97706}
-img{max-width:100%}
+.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{font-size:40px;line-height:1.15;margin:.2em 0 .1em}
+h2{font-size:20px;margin:34px 0 10px;color:var(--acc);text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+p{margin:.4em 0;color:#374151}
+.mut{color:var(--mut)}
+ul{margin:.4em 0 .4em 1.1em;padding:0}
+li{margin:.35em 0;color:#374151}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:18px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.card{background:#f8f9fa;border:1px solid #e0e0e0;border-radius:14px;padding:22px 26px;margin:18px 0}
-</style></head>
-<body>
-<div class="hero"><div class="wrap">
-<div class="top"><img src="logo.png" alt=""><div><div class="kicker">ООО «Вне кадра»</div><h1>Свет, звук, видео и сцена — одним договором</h1></div></div>
-<p>Техническое обеспечение мероприятий в Москве. Свой парк, своя бригада из 12 инженеров, склад в черте города. Без субподряда и перекладывания ответственности.</p>
+.tag{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:3px 10px;margin-bottom:14px}
+.foot{margin-top:44px;font-size:12px;color:var(--line);border-top:1px solid var(--line);padding-top:16px}
+.back{display:inline-block;margin-bottom:10px;font-size:13px;color:var(--mut)}
+.hero{background:linear-gradient(180deg,rgba(255,176,32,.10),transparent 70%);border-bottom:1px solid var(--line)}
+.price{font-size:26px;font-weight:700;color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#ffffff;font-weight:700;padding:12px 22px;border-radius:10px;margin-top:10px}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--acc);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+</style></head><body>
+<div class="hero"><div class="wrap" style="padding-bottom:36px">
+<div class="top"><img src="logo.png" alt=""><div><div class="kicker">Вне кадра · Москва</div>
+<div class="mut" style="font-size:13px">организация мероприятий · ОКВЭД 82.30</div></div></div>
+<div class="kicker">Свет · звук · видео · сцена</div>
+
+<h1>Свет, звук, видео и сцена —<br>одним договором</h1>
+<p class="mut">Техническое обеспечение мероприятий в Москве. Свой парк, своя бригада из 12 инженеров,
+склад в черте города. Без субподряда и перекладывания ответственности.</p>
+<a class="btn" href="#calc">Рассчитать смету</a>
+
 </div></div>
 <div class="wrap">
 
-<h2>Свой парк</h2>
-<p>6 035 000 ₽ оборудования и генераторов на собственном складе: свет, звук, видео, сцена.</p>
+<div class="grid">
+  <div class="card"><h2>Свой парк</h2><p>6 035 000 ₽ оборудования и генераторов на собственном складе: свет, звук, видео, сцена.</p></div>
+  <div class="card"><h2>Своя бригада</h2><p>12 инженеров в четырёх сменных звеньях. Кто собрал — тот и дежурит на площадке.</p></div>
+  <div class="card"><h2>Смена под ключ</h2><p>Монтаж 11:00, дежурство весь день, демонтаж на следующий день. Площадка не простаивает.</p></div>
+</div>
 
-<h2>Своя бригада</h2>
-<p>12 инженеров в четырёх сменных звеньях. Кто собрал — тот и дежурит на площадке.</p>
 
-<h2>Смена под ключ</h2>
-<p>Монтаж 11:00, дежурство весь день, демонтаж на следующий день. Площадка не простаивает.</p>
+<div class="card" id="calc">
+  <span class="tag">Калькулятор</span>
+  <h2 style="color:var(--txt);text-transform:none;letter-spacing:0;font-size:22px">Вилка сметы за три шага</h2>
+  <table>
+    <tr><th>Тип события</th><th>Средняя смета</th></tr>
+    <tr><td>Конференция, форум</td><td class="price">90 000 ₽</td></tr>
+    <tr><td>Выставка, стенд</td><td class="price">85 000 ₽</td></tr>
+    <tr><td>Корпоратив</td><td class="price">120 000 ₽</td></tr>
+    <tr><td>Городской праздник</td><td class="price">до 400 000 ₽</td></tr>
+  </table>
+  <p class="mut" style="font-size:13px">Точная смета — после райдера. Свободные даты подтверждаем за 1 день.</p>
+</div>
 
-<h2>Вилка сметы за три шага</h2>
-<table>
-<tr><th>Тип события</th><th>Средняя смета</th></tr>
-<tr><td>Конференция, форум</td><td>90 000 ₽</td></tr>
-<tr><td>Выставка, стенд</td><td>85 000 ₽</td></tr>
-<tr><td>Корпоратив</td><td>120 000 ₽</td></tr>
-<tr><td>Городской праздник</td><td>до 400 000 ₽</td></tr>
-</table>
 
 <h2>Что делаем</h2>
 <div class="grid">
-<div class="card"><strong>Конференции</strong><br>Свет сцены, звук речи, экраны, синхроперевод.</div>
-<div class="card"><strong>Выставки</strong><br>Заливка светом, электрика стенда, мониторы.</div>
-<div class="card"><strong>Городские праздники</strong><br>Сцена, уличный звук, генераторы.</div>
-<div class="card"><strong>Корпоративы</strong><br>Банкеты, презентации, DJ-сет.</div>
+  <div class="card"><h2>Конференции</h2><p>Свет сцены, звук речи, экраны, синхроперевод, рекординг.</p></div>
+  <div class="card"><h2>Выставки</h2><p>Заливка светом, электрика стенда, мониторы, промо-звук.</p></div>
+  <div class="card"><h2>Городские праздники</h2><p>Сцена, уличный звук, генераторы, ограждение техники.</p></div>
+  <div class="card"><h2>Корпоративы</h2><p>Банкеты, презентации, концертные номера, DJ-сет.</p></div>
 </div>
 
-<h2>Пять видов рекламы</h2>
-<p><strong>Кампания «Один договор. Одна бригада.»</strong></p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0">
-<div><img src="ad_billboard.jpg" style="width:100%"><br><small>1. Билборд 3×6 м</small></div>
-<div><img src="ad_merch.jpg" style="width:100%"><br><small>2. Мерч</small></div>
-<div><img src="ad_truck.jpg" style="width:100%"><br><small>3. Брендированный транспорт</small></div>
-<div><img src="ad_booth.jpg" style="width:100%"><br><small>4. Интерактивная стойка</small></div>
-</div>
-
-<p><strong>Бюджет кампании:</strong> разовые 6 820 000 ₽ + ежемесячные 415 000 ₽. Стоимость заявки 6 917 ₽.</p>
-
-<h2>Реализованные мероприятия</h2>
+<h2 id="ads">Пять видов рекламы</h2>
+<p class="mut">Кампания «Один договор. Одна бригада»: каждый носитель ведёт на этот сайт по одному QR-коду.</p>
 <div class="grid">
-<div class="card"><strong>Форум «Цифровой транспорт»</strong><br>2 дня · 1 200 участников</div>
-<div class="card"><strong>Открытие ТЦ</strong><br>Улица · 600 гостей</div>
-<div class="card"><strong>Корпоратив IT-компании</strong><br>Вечер · 400 человек</div>
-<div class="card"><strong>День города</strong><br>Сцена 12×8 м</div>
-<div class="card"><strong>Презентация автомобиля</strong><br>Шоурум · пресса</div>
-<div class="card"><strong>Благотворительный концерт</strong><br>Зал · 800 мест</div>
+  <div class="card" style="padding:0;overflow:hidden">
+    <img src="ad_billboard.jpg" alt="Билборд «Один договор. Одна бригада.»" style="width:100%;display:block">
+    <div style="padding:14px 18px 18px"><h2 style="margin:0 0 6px">1. Наружная реклама</h2>
+    <p class="mut" style="margin:0 0 10px">Билборд 3 × 6 м в деловом центре, октябрь—ноябрь: «Один договор. Одна бригада.»</p>
+    <a href="ad_billboard.jpg" target="_blank">Открыть макет →</a></div>
+  </div>
+  <div class="card" style="padding:0;overflow:hidden">
+    <img src="ad_merch.jpg" alt="Мерч: худи, кепка, термокружка" style="width:100%;display:block">
+    <div style="padding:14px 18px 18px"><h2 style="margin:0 0 6px">2. Мерч</h2>
+    <p class="mut" style="margin:0 0 10px">Худи, кепка и термокружка — подарки площадкам и корпоративным клиентам.</p>
+    <a href="ad_merch.jpg" target="_blank">Открыть макет →</a></div>
+  </div>
+  <div class="card" style="padding:0;overflow:hidden">
+    <img src="ad_truck.jpg" alt="Брендированный фургон «Мы создаём события»" style="width:100%;display:block">
+    <div style="padding:14px 18px 18px"><h2 style="margin:0 0 6px">3. Брендированный транспорт</h2>
+    <p class="mut" style="margin:0 0 10px">Фургон 5 т: «Мы создаём события» — техника едет на площадку с монтажной бригадой.</p>
+    <a href="ad_truck.jpg" target="_blank">Открыть макет →</a></div>
+  </div>
+  <div class="card" style="padding:0;overflow:hidden">
+    <img src="ad_booth.jpg" alt="Интерактивная стойка «Нажми — устрой шоу»" style="width:100%;display:block">
+    <div style="padding:14px 18px 18px"><h2 style="margin:0 0 6px">4. Интерактивная стойка</h2>
+    <p class="mut" style="margin:0 0 10px">Красная кнопка, экран с логотипом и вопросом «Чего не хватает этому месту?»: после шоу на экране — QR на эту страницу.</p>
+    <a href="ad_booth.jpg" target="_blank">Открыть фото →</a></div>
+  </div>
+  <div class="card" style="padding:0;overflow:hidden">
+    <video controls playsinline preload="none" poster="poster.jpg" style="width:100%;display:block;background:#000">
+      <source src="ad.mp4" type="video/mp4">
+    </video>
+    <div style="padding:14px 18px 18px"><h2 style="margin:0 0 6px">5. Видеоролик</h2>
+    <p class="mut" style="margin:0 0 10px">10 секунд о полном цикле: договор → монтаж → свет и звук → шоу. Экраны в ТЦ, соцсети, финал стойки.</p>
+    <a href="ad.mp4" target="_blank">Открыть ролик →</a></div>
+  </div>
 </div>
 
-<h2>Документы отдела маркетинга</h2>
-<p>
-<a href="docs/polozhenie-marketing.html">Положение об отделе маркетинга</a> ·
-<a href="docs/dolzhnostnaya-instruktsiya-marketing-manager.html">Должностная инструкция</a> ·
-<a href="docs/raschet-soderzhaniya-marketing.html">Расчёт содержания РМ</a> ·
-<a href="docs/kriterii-effektivnosti-marketing.html">Критерии эффективности</a>
-</p>
+<h2 id="budget">Бюджет кампании</h2>
+<p class="mut">Разовые вложения и ежемесячные платежи. Постоянные расходы держим на 415 000 ₽ в месяц — при чистой прибыли 855 608 ₽ остаётся 440 608 ₽ в месяц.</p>
+<div class="card" style="padding:0;overflow:auto">
+<table style="width:100%;border-collapse:collapse;font-size:15px">
+<thead><tr><th style="text-align:left;padding:12px 16px;border-bottom:1px solid #dadde3">Позиция</th><th style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">Разово, ₽</th><th style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">В месяц, ₽</th></tr></thead>
+<tbody>
+<tr><td style="padding:12px 16px;border-bottom:1px solid #dadde3">Интерактивная стойка в ТЦ<div class="mut" style="font-size:13px">конструкция и оформление бокса разово, аренда точки</div></td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">300 000</td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">215 000</td></tr>
+<tr><td style="padding:12px 16px;border-bottom:1px solid #dadde3">Реклама в фильме<div class="mut" style="font-size:13px">интеграция с участием артиста, обращение и финал с концертом</div></td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">6 000 000</td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">—</td></tr>
+<tr><td style="padding:12px 16px;border-bottom:1px solid #dadde3">Видео о работе бригады<div class="mut" style="font-size:13px">съёмка и монтаж разово, минимальный пакет показов</div></td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">300 000</td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">100 000</td></tr>
+<tr><td style="padding:12px 16px;border-bottom:1px solid #dadde3">Мерч и оклейка фургона<div class="mut" style="font-size:13px">кепки, худи, брендинг рабочего фургона</div></td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">200 000</td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">0</td></tr>
+<tr><td style="padding:12px 16px;border-bottom:1px solid #dadde3">Два билборда на дорогах<div class="mut" style="font-size:13px">печать и монтаж щитов, продление размещения</div></td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">20 000</td><td style="text-align:right;padding:12px 16px;border-bottom:1px solid #dadde3">100 000</td></tr>
+<tr><td style="padding:12px 16px;font-weight:700">Итого</td><td style="text-align:right;padding:12px 16px;font-weight:700">6 820 000</td><td style="text-align:right;padding:12px 16px;font-weight:700">415 000</td></tr>
+</tbody></table></div>
+<p class="mut">В год реклама — 4 980 000 ₽, вся кампания с разовыми вложениями — 11 800 000 ₽. Стоимость заявки — 6 917 ₽, договора — 34 583 ₽ при конверсии 20 %.</p>
 
-<h2>Все документы</h2>
-<p><a href="docs/">docs/</a> — 24 документа для 6 подразделений</p>
+<h2 id="portfolio">Реализованные мероприятия</h2>
+<div class="grid">
+  <div class="card"><h2>Форум «Цифровой транспорт»</h2><p class="mut">2 дня · 1 200 участников</p><p>Свет сцены, звук речи в двух залах, экраны, синхроперевод, рекординг.</p></div>
+  <div class="card"><h2>Открытие торгового центра</h2><p class="mut">Улица · 600 гостей</p><p>Сцена под открытым небом, уличный звук, генераторы, ограждение техники.</p></div>
+  <div class="card"><h2>Корпоратив IT-компании</h2><p class="mut">Один вечер · 400 человек</p><p>Банкетная сцена, DJ-сет, видео-контент на двух экранах, световые акценты.</p></div>
+  <div class="card"><h2>День города</h2><p class="mut">Городская площадь</p><p>Сцена 12 × 8 м, уличный звук, прожекторный свет, дежурство бригады весь день.</p></div>
+  <div class="card"><h2>Презентация автомобиля</h2><p class="mut">Шоурум · пресса</p><p>Световая драматургия, LED-экран, рекординг, звук под спикеров.</p></div>
+  <div class="card"><h2>Благотворительный концерт</h2><p class="mut">Зал · 800 мест</p><p>Звук зала и мониторы на сцене, свет по райдеру артистов, рекординг.</p></div>
+</div>
+
+<h2 id="zayavka">Оставить заявку</h2>
+<div class="card">
+  <p class="mut" style="margin-top:0">Опишите событие — ответим в течение рабочего дня, пришлём вилку сметы и свободные даты.</p>
+  <form onsubmit="const f=this;const t=[f.name.value,f.phone.value,f.kind.value,f.date.value,f.note.value].join(' | ');location.href='mailto:zakaz@vne-kadra.ru?subject='+encodeURIComponent('Заявка на мероприятие')+'&body='+encodeURIComponent(t);return false;" style="display:grid;gap:10px;max-width:520px">
+    <input name="name" required placeholder="Как вас зовут" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#dadde3);background:#f3f4f6;color:inherit">
+    <input name="phone" required placeholder="Телефон или Telegram" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#dadde3);background:#f3f4f6;color:inherit">
+    <select name="kind" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#dadde3);background:#f3f4f6;color:inherit">
+      <option>Конференция или форум</option><option>Выставка</option><option>Городской праздник</option><option>Корпоратив</option><option>Другое</option>
+    </select>
+    <input name="date" type="date" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#dadde3);background:#f3f4f6;color:inherit">
+    <textarea name="note" rows="3" placeholder="Площадка, число гостей, что нужно: свет, звук, видео, сцена" style="padding:10px 12px;border-radius:8px;border:1px solid var(--line,#dadde3);background:#f3f4f6;color:inherit"></textarea>
+    <button type="submit" style="padding:12px 18px;border-radius:8px;border:0;background:var(--acc,#ffb020);color:#fff;font-weight:700;cursor:pointer">Отправить заявку</button>
+  </form>
+</div>
 
 <h2>Соцсети</h2>
-<p>Telegram: «За кадром» · VK: анонсы и кейсы · YouTube: шоурилы</p>
+<div class="grid">
+  <div class="card"><h2>Telegram</h2><p class="mut">Канал «За кадром»</p><p>Бэкстейдж монтажа, таймлапсы сборки, разборы сложных площадок.</p></div>
+  <div class="card"><h2>VK</h2><p class="mut">Анонсы и кейсы</p><p>Фото с прошедших событий, свободные даты, акции для площадок.</p></div>
+  <div class="card"><h2>YouTube</h2><p class="mut">Шоурилы</p><p>Минутные ролики с событий: как выглядит свет и звук на деле.</p></div>
+</div>
 
 <h2>Команда</h2>
-<p>Клопов Егор — ген. директор · Стрюкова Арина — менеджер · Пальчевская Екатерина — торговый агент · Генералов Владислав — менеджер по рекламе · Терехов Георгий — снабжение · Федосеев Николай — бухгалтер · 12 инженеров в четырёх звеньях</p>
+<p>Клопов Егор — генеральный директор · Генералов Владислав — менеджер по рекламе · Терехов Георгий — агент по снабжению ·
+Федосеев Николай — бухгалтер · Пальчевская Екатерина — торговый агент · Стрюкова Арина — менеджер проектов ·
+12 инженеров в четырёх звеньях.</p>
 
-<h2>Рекламная кампания</h2>
-<p><a href="docs/ad-campaign.html">Подробнее о пяти носителях →</a></p>
+<h2>Структура и подразделения</h2>
+<div class="grid">
+  <div class="card"><h2>Структура управления</h2><p class="mut">Уровни, подчинение, зоны ответственности</p><a href="struktura.html">Открыть схему →</a></div>
+  <div class="card"><h2>Руководство</h2><p class="mut">Клопов Егор</p><a href="upravlenie.html">Положение →</a></div>
+  <div class="card"><h2>Проектный офис</h2><p class="mut">Стрюкова Арина + 12 инженеров</p><a href="proektnyy-ofis.html">Положение →</a></div>
+  <div class="card"><h2>Коммерческий отдел</h2><p class="mut">Пальчевская Екатерина</p><a href="kommercheskiy.html">Положение →</a></div>
+  <div class="card"><h2>Отдел маркетинга</h2><p class="mut">Генералов Владислав</p><a href="marketing.html">Положение →</a></div>
+  <div class="card"><h2>Отдел снабжения</h2><p class="mut">Терехов Георгий</p><a href="snabzhenie.html">Положение →</a></div>
+  <div class="card"><h2>Бухгалтерия</h2><p class="mut">Федосеев Николай</p><a href="buhgalteria.html">Положение →</a></div>
+</div>
 
-<div class="foot"><p>ООО «Вне кадра» · Москва · 2026 · Учебный проект</p></div>
+<h2>Должностные инструкции</h2>
+<div class="grid">
+<div class="card"><h2>Генеральный директор</h2><p class="mut">Клопов Егор</p><a href="instrukcii/klopov.html">Открыть инструкцию →</a></div><div class="card"><h2>Менеджер по рекламе</h2><p class="mut">Генералов Владислав</p><a href="instrukcii/generalov.html">Открыть инструкцию →</a></div><div class="card"><h2>Агент по снабжению</h2><p class="mut">Терехов Георгий</p><a href="instrukcii/terehov.html">Открыть инструкцию →</a></div><div class="card"><h2>Бухгалтер</h2><p class="mut">Федосеев Николай</p><a href="instrukcii/fedoseev.html">Открыть инструкцию →</a></div><div class="card"><h2>Торговый агент</h2><p class="mut">Пальчевская Екатерина</p><a href="instrukcii/palchevskaya.html">Открыть инструкцию →</a></div><div class="card"><h2>Менеджер проектов</h2><p class="mut">Стрюкова Арина</p><a href="instrukcii/stryukova.html">Открыть инструкцию →</a></div><div class="card"><h2>Инженер техобеспечения</h2><p class="mut">4 звена · 12 человек</p><a href="instrukcii/engineer.html">Открыть инструкцию →</a></div>
+</div>
+
+<div class="card"><h2>Контакт</h2><p>Москва, склад в черте города. Заявка — через сайт или по телефону,
+ответ в течение рабочего дня. <span class="mut">Учебный проект, 2026.</span></p></div>
+<div class="foot">ООО «Вне кадра» · Итоговая работа № 2 по дисциплине «Теория управления» · Москва · 2026</div>
 </div></body></html>
